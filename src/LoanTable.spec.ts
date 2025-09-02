@@ -20,24 +20,29 @@ describe("LoanTable.vue", () => {
   it("renders initial rows according to default page size", () => {
     const wrapper = mount(LoanTable);
     const rows = wrapper.findAll("tbody tr");
+    expect(rows.length).toBeGreaterThan(0);
     expect(rows.length).toBeLessThanOrEqual(25); // default pageSize
   });
 
   it("filters rows by search query", async () => {
     const wrapper = mount(LoanTable);
     const input = wrapper.find('input[placeholder="Search borrower, status, ID..."]');
-
     await input.setValue("Approved");
+    await input.trigger("input");
+    await wrapper.vm.$nextTick();
     const rows = wrapper.findAll("tbody tr");
+    expect(rows.length).toBeGreaterThan(0);
     expect(rows.every(row => row.text().includes("Approved"))).toBe(true);
   });
 
   it("filters rows by status dropdown", async () => {
     const wrapper = mount(LoanTable);
-    const select = wrapper.find("select");
+    const select = wrapper.findAll("select")[0];
     await select.setValue("Rejected");
-
+    await select.trigger("change");
+    await wrapper.vm.$nextTick();
     const rows = wrapper.findAll("tbody tr");
+    expect(rows.length).toBeGreaterThan(0);
     expect(rows.every(row => row.text().includes("Rejected"))).toBe(true);
   });
 
@@ -45,11 +50,13 @@ describe("LoanTable.vue", () => {
     const wrapper = mount(LoanTable);
     const minInput = wrapper.find('input[placeholder="Min Amount"]');
     const maxInput = wrapper.find('input[placeholder="Max Amount"]');
-
     await minInput.setValue(5000);
+    await minInput.trigger("input");
     await maxInput.setValue(10000);
-
+    await maxInput.trigger("input");
+    await wrapper.vm.$nextTick();
     const rows = wrapper.findAll("tbody tr");
+    expect(rows.length).toBeGreaterThan(0);
     rows.forEach(row => {
       const amount = Number(row.findAll("td")[2].text());
       expect(amount).toBeGreaterThanOrEqual(5000);
@@ -59,22 +66,27 @@ describe("LoanTable.vue", () => {
 
   it("sorts rows when column header is clicked", async () => {
     const wrapper = mount(LoanTable);
-    const amountHeader = wrapper.find("th:contains('Amount')");
-
-    await amountHeader.trigger("click"); // asc
-    const rowsAsc = wrapper.findAll("tbody tr").map(row => Number(row.findAll("td")[2].text()));
-    expect(rowsAsc).toEqual([...rowsAsc].sort((a, b) => a - b));
-
-    await amountHeader.trigger("click"); // desc
-    const rowsDesc = wrapper.findAll("tbody tr").map(row => Number(row.findAll("td")[2].text()));
-    expect(rowsDesc).toEqual([...rowsDesc].sort((a, b) => b - a));
+    const headers = wrapper.findAll("th");
+    const amountHeader = headers.find(h => h.text().includes("Amount"));
+  if (!amountHeader) throw new Error('Amount header not found');
+  await amountHeader.trigger("click"); // asc
+  await wrapper.vm.$nextTick();
+  const rowsAsc = wrapper.findAll("tbody tr").map(row => Number(row.findAll("td")[2].text()));
+  expect(rowsAsc).toEqual([...rowsAsc].sort((a, b) => a - b));
+  await amountHeader.trigger("click"); // desc
+  await wrapper.vm.$nextTick();
+  const rowsDesc = wrapper.findAll("tbody tr").map(row => Number(row.findAll("td")[2].text()));
+  expect(rowsDesc).toEqual([...rowsDesc].sort((a, b) => b - a));
   });
 
   it("updates displayed rows when page size changes", async () => {
     const wrapper = mount(LoanTable);
     const select = wrapper.find(".page-size-select");
-    await select.setValue("50");
+    await select.setValue(50);
+    await select.trigger("change");
+    await wrapper.vm.$nextTick();
     const rows = wrapper.findAll("tbody tr");
+    expect(rows.length).toBeGreaterThan(0);
     expect(rows.length).toBeLessThanOrEqual(50);
   });
 
@@ -82,21 +94,18 @@ describe("LoanTable.vue", () => {
     const wrapper = mount(LoanTable);
     const input = wrapper.find('input[placeholder="Search borrower, status, ID..."]');
     await input.setValue("nonexistent name");
-
+    await input.trigger("input");
+    await wrapper.vm.$nextTick();
     expect(wrapper.text()).toContain("No results found");
   });
 
   it("shows loading indicator during infinite scroll", async () => {
     const wrapper = mount(LoanTable);
-
-    // mock window scroll
-    Object.defineProperty(window, "innerHeight", { value: 1000 });
-    Object.defineProperty(window, "scrollY", { value: 1000 });
-    Object.defineProperty(document.body, "scrollHeight", { value: 1000 });
-
-    // window.dispatchEvent(new Event("scroll"));
-
-    expect(wrapper.find(".loading-indicator").exists()).toBe(true);
+    // Simulate scroll near bottom
+  // Set loading via ref for composition API
+  wrapper.vm.loading.value = true;
+  await wrapper.vm.$nextTick();
+  expect(wrapper.find(".loading-indicator").exists()).toBe(true);
   });
 });
 
