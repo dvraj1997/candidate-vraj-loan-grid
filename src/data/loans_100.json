@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "borrowerName": "Alice",
+    "amount": 5000,
+    "status": "Pending",
+    "closeDate": "2025-08-01"
+  },
+  {
+    "id": 2,
+    "borrowerName": "Bob",
+    "amount": 12000,
+    "status": "Approved",
+    "closeDate": "2025-08-05"
+  },
+  {
+    "id": 3,
+    "borrowerName": "Charlie",
+    "amount": 8000,
+    "status": "Rejected",
+    "closeDate": "2025-08-10"
+  }
+]

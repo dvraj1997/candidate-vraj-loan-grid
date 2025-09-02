@@ -1,0 +1,3502 @@
+[
+  {
+    "id": 1,
+    "borrowerName": "Charlie",
+    "amount": 28082,
+    "status": "Pending",
+    "closeDate": "2025-02-18"
+  },
+  {
+    "id": 2,
+    "borrowerName": "Helen",
+    "amount": 23481,
+    "status": "Rejected",
+    "closeDate": "2025-02-26"
+  },
+  {
+    "id": 3,
+    "borrowerName": "Grace",
+    "amount": 25845,
+    "status": "Closed",
+    "closeDate": "2025-11-16"
+  },
+  {
+    "id": 4,
+    "borrowerName": "Eva",
+    "amount": 14531,
+    "status": "Pending",
+    "closeDate": "2024-09-19"
+  },
+  {
+    "id": 5,
+    "borrowerName": "Helen",
+    "amount": 32395,
+    "status": "Pending",
+    "closeDate": "2024-01-05"
+  },
+  {
+    "id": 6,
+    "borrowerName": "Alice",
+    "amount": 34014,
+    "status": "Approved",
+    "closeDate": "2024-08-04"
+  },
+  {
+    "id": 7,
+    "borrowerName": "Frank",
+    "amount": 1344,
+    "status": "Closed",
+    "closeDate": "2024-03-06"
+  },
+  {
+    "id": 8,
+    "borrowerName": "Frank",
+    "amount": 4224,
+    "status": "Pending",
+    "closeDate": "2024-02-21"
+  },
+  {
+    "id": 9,
+    "borrowerName": "Ian",
+    "amount": 27920,
+    "status": "Approved",
+    "closeDate": "2025-04-15"
+  },
+  {
+    "id": 10,
+    "borrowerName": "Frank",
+    "amount": 49143,
+    "status": "Pending",
+    "closeDate": "2025-08-07"
+  },
+  {
+    "id": 11,
+    "borrowerName": "Jack",
+    "amount": 44368,
+    "status": "Approved",
+    "closeDate": "2025-08-16"
+  },
+  {
+    "id": 12,
+    "borrowerName": "Charlie",
+    "amount": 28190,
+    "status": "Approved",
+    "closeDate": "2025-11-11"
+  },
+  {
+    "id": 13,
+    "borrowerName": "Bob",
+    "amount": 46235,
+    "status": "Rejected",
+    "closeDate": "2025-01-10"
+  },
+  {
+    "id": 14,
+    "borrowerName": "Alice",
+    "amount": 17938,
+    "status": "Approved",
+    "closeDate": "2025-02-14"
+  },
+  {
+    "id": 15,
+    "borrowerName": "Helen",
+    "amount": 1288,
+    "status": "Approved",
+    "closeDate": "2025-02-06"
+  },
+  {
+    "id": 16,
+    "borrowerName": "Bob",
+    "amount": 29050,
+    "status": "Pending",
+    "closeDate": "2025-01-03"
+  },
+  {
+    "id": 17,
+    "borrowerName": "Helen",
+    "amount": 35006,
+    "status": "Approved",
+    "closeDate": "2024-08-10"
+  },
+  {
+    "id": 18,
+    "borrowerName": "Bob",
+    "amount": 27077,
+    "status": "Rejected",
+    "closeDate": "2024-10-16"
+  },
+  {
+    "id": 19,
+    "borrowerName": "David",
+    "amount": 14507,
+    "status": "Approved",
+    "closeDate": "2024-10-28"
+  },
+  {
+    "id": 20,
+    "borrowerName": "Frank",
+    "amount": 41621,
+    "status": "Rejected",
+    "closeDate": "2024-07-31"
+  },
+  {
+    "id": 21,
+    "borrowerName": "Charlie",
+    "amount": 42004,
+    "status": "Pending",
+    "closeDate": "2024-03-30"
+  },
+  {
+    "id": 22,
+    "borrowerName": "Frank",
+    "amount": 33080,
+    "status": "Closed",
+    "closeDate": "2024-11-29"
+  },
+  {
+    "id": 23,
+    "borrowerName": "David",
+    "amount": 42545,
+    "status": "Rejected",
+    "closeDate": "2024-05-04"
+  },
+  {
+    "id": 24,
+    "borrowerName": "David",
+    "amount": 29378,
+    "status": "Rejected",
+    "closeDate": "2025-02-28"
+  },
+  {
+    "id": 25,
+    "borrowerName": "Bob",
+    "amount": 12559,
+    "status": "Approved",
+    "closeDate": "2024-04-09"
+  },
+  {
+    "id": 26,
+    "borrowerName": "Helen",
+    "amount": 47623,
+    "status": "Approved",
+    "closeDate": "2024-02-17"
+  },
+  {
+    "id": 27,
+    "borrowerName": "Jack",
+    "amount": 23138,
+    "status": "Closed",
+    "closeDate": "2025-05-30"
+  },
+  {
+    "id": 28,
+    "borrowerName": "Helen",
+    "amount": 35233,
+    "status": "Closed",
+    "closeDate": "2025-01-01"
+  },
+  {
+    "id": 29,
+    "borrowerName": "Grace",
+    "amount": 28280,
+    "status": "Closed",
+    "closeDate": "2024-07-15"
+  },
+  {
+    "id": 30,
+    "borrowerName": "Bob",
+    "amount": 35074,
+    "status": "Closed",
+    "closeDate": "2024-08-10"
+  },
+  {
+    "id": 31,
+    "borrowerName": "Charlie",
+    "amount": 28973,
+    "status": "Rejected",
+    "closeDate": "2025-05-27"
+  },
+  {
+    "id": 32,
+    "borrowerName": "David",
+    "amount": 2665,
+    "status": "Rejected",
+    "closeDate": "2024-01-27"
+  },
+  {
+    "id": 33,
+    "borrowerName": "Eva",
+    "amount": 42115,
+    "status": "Approved",
+    "closeDate": "2025-07-10"
+  },
+  {
+    "id": 34,
+    "borrowerName": "Alice",
+    "amount": 11227,
+    "status": "Closed",
+    "closeDate": "2024-06-27"
+  },
+  {
+    "id": 35,
+    "borrowerName": "Bob",
+    "amount": 8583,
+    "status": "Approved",
+    "closeDate": "2025-08-05"
+  },
+  {
+    "id": 36,
+    "borrowerName": "Charlie",
+    "amount": 35134,
+    "status": "Approved",
+    "closeDate": "2024-01-03"
+  },
+  {
+    "id": 37,
+    "borrowerName": "Ian",
+    "amount": 32409,
+    "status": "Closed",
+    "closeDate": "2024-12-14"
+  },
+  {
+    "id": 38,
+    "borrowerName": "Bob",
+    "amount": 47336,
+    "status": "Pending",
+    "closeDate": "2025-10-03"
+  },
+  {
+    "id": 39,
+    "borrowerName": "David",
+    "amount": 31004,
+    "status": "Closed",
+    "closeDate": "2024-11-07"
+  },
+  {
+    "id": 40,
+    "borrowerName": "David",
+    "amount": 27088,
+    "status": "Closed",
+    "closeDate": "2025-01-31"
+  },
+  {
+    "id": 41,
+    "borrowerName": "Jack",
+    "amount": 27645,
+    "status": "Approved",
+    "closeDate": "2025-03-26"
+  },
+  {
+    "id": 42,
+    "borrowerName": "Ian",
+    "amount": 28368,
+    "status": "Pending",
+    "closeDate": "2024-05-24"
+  },
+  {
+    "id": 43,
+    "borrowerName": "Frank",
+    "amount": 6901,
+    "status": "Approved",
+    "closeDate": "2025-02-03"
+  },
+  {
+    "id": 44,
+    "borrowerName": "Charlie",
+    "amount": 12480,
+    "status": "Rejected",
+    "closeDate": "2024-10-18"
+  },
+  {
+    "id": 45,
+    "borrowerName": "Frank",
+    "amount": 22391,
+    "status": "Rejected",
+    "closeDate": "2025-10-24"
+  },
+  {
+    "id": 46,
+    "borrowerName": "Grace",
+    "amount": 30049,
+    "status": "Approved",
+    "closeDate": "2025-06-09"
+  },
+  {
+    "id": 47,
+    "borrowerName": "Helen",
+    "amount": 45686,
+    "status": "Pending",
+    "closeDate": "2024-03-13"
+  },
+  {
+    "id": 48,
+    "borrowerName": "Alice",
+    "amount": 45370,
+    "status": "Rejected",
+    "closeDate": "2024-03-13"
+  },
+  {
+    "id": 49,
+    "borrowerName": "David",
+    "amount": 35685,
+    "status": "Closed",
+    "closeDate": "2025-07-05"
+  },
+  {
+    "id": 50,
+    "borrowerName": "David",
+    "amount": 14385,
+    "status": "Rejected",
+    "closeDate": "2024-09-05"
+  },
+  {
+    "id": 51,
+    "borrowerName": "Bob",
+    "amount": 25953,
+    "status": "Closed",
+    "closeDate": "2024-04-02"
+  },
+  {
+    "id": 52,
+    "borrowerName": "Alice",
+    "amount": 9266,
+    "status": "Closed",
+    "closeDate": "2025-04-18"
+  },
+  {
+    "id": 53,
+    "borrowerName": "Ian",
+    "amount": 14256,
+    "status": "Rejected",
+    "closeDate": "2025-10-11"
+  },
+  {
+    "id": 54,
+    "borrowerName": "Eva",
+    "amount": 44936,
+    "status": "Pending",
+    "closeDate": "2025-01-05"
+  },
+  {
+    "id": 55,
+    "borrowerName": "Grace",
+    "amount": 17887,
+    "status": "Pending",
+    "closeDate": "2025-11-23"
+  },
+  {
+    "id": 56,
+    "borrowerName": "Helen",
+    "amount": 4454,
+    "status": "Approved",
+    "closeDate": "2025-10-15"
+  },
+  {
+    "id": 57,
+    "borrowerName": "Helen",
+    "amount": 33380,
+    "status": "Approved",
+    "closeDate": "2025-09-25"
+  },
+  {
+    "id": 58,
+    "borrowerName": "Alice",
+    "amount": 41655,
+    "status": "Closed",
+    "closeDate": "2024-02-20"
+  },
+  {
+    "id": 59,
+    "borrowerName": "Charlie",
+    "amount": 21323,
+    "status": "Closed",
+    "closeDate": "2025-06-13"
+  },
+  {
+    "id": 60,
+    "borrowerName": "Bob",
+    "amount": 35949,
+    "status": "Pending",
+    "closeDate": "2025-04-20"
+  },
+  {
+    "id": 61,
+    "borrowerName": "Frank",
+    "amount": 15674,
+    "status": "Pending",
+    "closeDate": "2024-10-10"
+  },
+  {
+    "id": 62,
+    "borrowerName": "Ian",
+    "amount": 16826,
+    "status": "Closed",
+    "closeDate": "2024-10-31"
+  },
+  {
+    "id": 63,
+    "borrowerName": "Ian",
+    "amount": 44143,
+    "status": "Closed",
+    "closeDate": "2025-08-30"
+  },
+  {
+    "id": 64,
+    "borrowerName": "Alice",
+    "amount": 3852,
+    "status": "Pending",
+    "closeDate": "2025-10-09"
+  },
+  {
+    "id": 65,
+    "borrowerName": "Frank",
+    "amount": 17531,
+    "status": "Approved",
+    "closeDate": "2025-03-30"
+  },
+  {
+    "id": 66,
+    "borrowerName": "Charlie",
+    "amount": 48459,
+    "status": "Closed",
+    "closeDate": "2024-03-27"
+  },
+  {
+    "id": 67,
+    "borrowerName": "Helen",
+    "amount": 37686,
+    "status": "Pending",
+    "closeDate": "2025-09-29"
+  },
+  {
+    "id": 68,
+    "borrowerName": "Grace",
+    "amount": 37821,
+    "status": "Closed",
+    "closeDate": "2024-04-07"
+  },
+  {
+    "id": 69,
+    "borrowerName": "Grace",
+    "amount": 23985,
+    "status": "Rejected",
+    "closeDate": "2025-08-28"
+  },
+  {
+    "id": 70,
+    "borrowerName": "Ian",
+    "amount": 39909,
+    "status": "Approved",
+    "closeDate": "2025-11-27"
+  },
+  {
+    "id": 71,
+    "borrowerName": "Helen",
+    "amount": 2697,
+    "status": "Pending",
+    "closeDate": "2024-03-01"
+  },
+  {
+    "id": 72,
+    "borrowerName": "Bob",
+    "amount": 29750,
+    "status": "Closed",
+    "closeDate": "2024-03-14"
+  },
+  {
+    "id": 73,
+    "borrowerName": "Charlie",
+    "amount": 6972,
+    "status": "Closed",
+    "closeDate": "2024-12-22"
+  },
+  {
+    "id": 74,
+    "borrowerName": "Jack",
+    "amount": 40444,
+    "status": "Pending",
+    "closeDate": "2025-02-09"
+  },
+  {
+    "id": 75,
+    "borrowerName": "Alice",
+    "amount": 16849,
+    "status": "Pending",
+    "closeDate": "2025-08-07"
+  },
+  {
+    "id": 76,
+    "borrowerName": "Grace",
+    "amount": 39757,
+    "status": "Approved",
+    "closeDate": "2024-07-21"
+  },
+  {
+    "id": 77,
+    "borrowerName": "Helen",
+    "amount": 46693,
+    "status": "Pending",
+    "closeDate": "2025-07-17"
+  },
+  {
+    "id": 78,
+    "borrowerName": "David",
+    "amount": 41728,
+    "status": "Closed",
+    "closeDate": "2025-08-14"
+  },
+  {
+    "id": 79,
+    "borrowerName": "Charlie",
+    "amount": 17575,
+    "status": "Pending",
+    "closeDate": "2024-08-18"
+  },
+  {
+    "id": 80,
+    "borrowerName": "Grace",
+    "amount": 45241,
+    "status": "Closed",
+    "closeDate": "2025-07-15"
+  },
+  {
+    "id": 81,
+    "borrowerName": "Frank",
+    "amount": 38609,
+    "status": "Approved",
+    "closeDate": "2024-09-12"
+  },
+  {
+    "id": 82,
+    "borrowerName": "Alice",
+    "amount": 22112,
+    "status": "Rejected",
+    "closeDate": "2025-08-07"
+  },
+  {
+    "id": 83,
+    "borrowerName": "Bob",
+    "amount": 9684,
+    "status": "Closed",
+    "closeDate": "2024-04-02"
+  },
+  {
+    "id": 84,
+    "borrowerName": "Eva",
+    "amount": 34982,
+    "status": "Closed",
+    "closeDate": "2024-03-24"
+  },
+  {
+    "id": 85,
+    "borrowerName": "Jack",
+    "amount": 20565,
+    "status": "Closed",
+    "closeDate": "2024-03-31"
+  },
+  {
+    "id": 86,
+    "borrowerName": "Jack",
+    "amount": 20300,
+    "status": "Pending",
+    "closeDate": "2024-12-22"
+  },
+  {
+    "id": 87,
+    "borrowerName": "Charlie",
+    "amount": 28768,
+    "status": "Rejected",
+    "closeDate": "2024-02-14"
+  },
+  {
+    "id": 88,
+    "borrowerName": "Eva",
+    "amount": 36882,
+    "status": "Pending",
+    "closeDate": "2024-08-24"
+  },
+  {
+    "id": 89,
+    "borrowerName": "Grace",
+    "amount": 34564,
+    "status": "Approved",
+    "closeDate": "2025-07-02"
+  },
+  {
+    "id": 90,
+    "borrowerName": "Bob",
+    "amount": 9073,
+    "status": "Approved",
+    "closeDate": "2024-11-22"
+  },
+  {
+    "id": 91,
+    "borrowerName": "Charlie",
+    "amount": 39375,
+    "status": "Pending",
+    "closeDate": "2024-08-27"
+  },
+  {
+    "id": 92,
+    "borrowerName": "Helen",
+    "amount": 11319,
+    "status": "Closed",
+    "closeDate": "2025-05-19"
+  },
+  {
+    "id": 93,
+    "borrowerName": "Alice",
+    "amount": 18682,
+    "status": "Rejected",
+    "closeDate": "2024-02-20"
+  },
+  {
+    "id": 94,
+    "borrowerName": "Jack",
+    "amount": 32609,
+    "status": "Rejected",
+    "closeDate": "2024-08-31"
+  },
+  {
+    "id": 95,
+    "borrowerName": "Alice",
+    "amount": 6199,
+    "status": "Approved",
+    "closeDate": "2025-10-13"
+  },
+  {
+    "id": 96,
+    "borrowerName": "Charlie",
+    "amount": 30400,
+    "status": "Approved",
+    "closeDate": "2025-09-25"
+  },
+  {
+    "id": 97,
+    "borrowerName": "Jack",
+    "amount": 46944,
+    "status": "Rejected",
+    "closeDate": "2025-10-23"
+  },
+  {
+    "id": 98,
+    "borrowerName": "Jack",
+    "amount": 19433,
+    "status": "Pending",
+    "closeDate": "2024-03-19"
+  },
+  {
+    "id": 99,
+    "borrowerName": "Charlie",
+    "amount": 42748,
+    "status": "Approved",
+    "closeDate": "2024-03-15"
+  },
+  {
+    "id": 100,
+    "borrowerName": "Grace",
+    "amount": 20450,
+    "status": "Approved",
+    "closeDate": "2024-05-31"
+  },
+  {
+    "id": 101,
+    "borrowerName": "Grace",
+    "amount": 15445,
+    "status": "Closed",
+    "closeDate": "2024-12-28"
+  },
+  {
+    "id": 102,
+    "borrowerName": "Ian",
+    "amount": 26417,
+    "status": "Rejected",
+    "closeDate": "2024-03-14"
+  },
+  {
+    "id": 103,
+    "borrowerName": "Jack",
+    "amount": 46392,
+    "status": "Pending",
+    "closeDate": "2024-03-31"
+  },
+  {
+    "id": 104,
+    "borrowerName": "Grace",
+    "amount": 13174,
+    "status": "Rejected",
+    "closeDate": "2024-02-21"
+  },
+  {
+    "id": 105,
+    "borrowerName": "Alice",
+    "amount": 13588,
+    "status": "Approved",
+    "closeDate": "2025-05-01"
+  },
+  {
+    "id": 106,
+    "borrowerName": "Jack",
+    "amount": 48073,
+    "status": "Pending",
+    "closeDate": "2025-05-19"
+  },
+  {
+    "id": 107,
+    "borrowerName": "Eva",
+    "amount": 30285,
+    "status": "Rejected",
+    "closeDate": "2024-11-18"
+  },
+  {
+    "id": 108,
+    "borrowerName": "Grace",
+    "amount": 18875,
+    "status": "Closed",
+    "closeDate": "2024-02-20"
+  },
+  {
+    "id": 109,
+    "borrowerName": "Charlie",
+    "amount": 9759,
+    "status": "Closed",
+    "closeDate": "2024-03-04"
+  },
+  {
+    "id": 110,
+    "borrowerName": "Jack",
+    "amount": 19926,
+    "status": "Pending",
+    "closeDate": "2025-01-27"
+  },
+  {
+    "id": 111,
+    "borrowerName": "Helen",
+    "amount": 8078,
+    "status": "Approved",
+    "closeDate": "2025-09-15"
+  },
+  {
+    "id": 112,
+    "borrowerName": "Alice",
+    "amount": 38539,
+    "status": "Pending",
+    "closeDate": "2024-03-17"
+  },
+  {
+    "id": 113,
+    "borrowerName": "Bob",
+    "amount": 21863,
+    "status": "Closed",
+    "closeDate": "2024-07-18"
+  },
+  {
+    "id": 114,
+    "borrowerName": "Eva",
+    "amount": 18707,
+    "status": "Rejected",
+    "closeDate": "2024-07-13"
+  },
+  {
+    "id": 115,
+    "borrowerName": "Helen",
+    "amount": 24679,
+    "status": "Closed",
+    "closeDate": "2024-07-16"
+  },
+  {
+    "id": 116,
+    "borrowerName": "Grace",
+    "amount": 38795,
+    "status": "Rejected",
+    "closeDate": "2024-08-16"
+  },
+  {
+    "id": 117,
+    "borrowerName": "Eva",
+    "amount": 7328,
+    "status": "Approved",
+    "closeDate": "2024-05-31"
+  },
+  {
+    "id": 118,
+    "borrowerName": "Frank",
+    "amount": 23682,
+    "status": "Closed",
+    "closeDate": "2024-02-23"
+  },
+  {
+    "id": 119,
+    "borrowerName": "Ian",
+    "amount": 45327,
+    "status": "Approved",
+    "closeDate": "2024-06-19"
+  },
+  {
+    "id": 120,
+    "borrowerName": "Eva",
+    "amount": 23005,
+    "status": "Closed",
+    "closeDate": "2025-10-21"
+  },
+  {
+    "id": 121,
+    "borrowerName": "Eva",
+    "amount": 30738,
+    "status": "Closed",
+    "closeDate": "2024-03-23"
+  },
+  {
+    "id": 122,
+    "borrowerName": "David",
+    "amount": 16326,
+    "status": "Pending",
+    "closeDate": "2025-08-02"
+  },
+  {
+    "id": 123,
+    "borrowerName": "Helen",
+    "amount": 17286,
+    "status": "Pending",
+    "closeDate": "2025-08-10"
+  },
+  {
+    "id": 124,
+    "borrowerName": "Bob",
+    "amount": 49518,
+    "status": "Approved",
+    "closeDate": "2024-04-17"
+  },
+  {
+    "id": 125,
+    "borrowerName": "Eva",
+    "amount": 25037,
+    "status": "Approved",
+    "closeDate": "2024-12-08"
+  },
+  {
+    "id": 126,
+    "borrowerName": "Helen",
+    "amount": 42545,
+    "status": "Pending",
+    "closeDate": "2024-01-30"
+  },
+  {
+    "id": 127,
+    "borrowerName": "Alice",
+    "amount": 33607,
+    "status": "Pending",
+    "closeDate": "2024-07-26"
+  },
+  {
+    "id": 128,
+    "borrowerName": "Jack",
+    "amount": 7379,
+    "status": "Approved",
+    "closeDate": "2024-12-15"
+  },
+  {
+    "id": 129,
+    "borrowerName": "Frank",
+    "amount": 16405,
+    "status": "Approved",
+    "closeDate": "2025-09-25"
+  },
+  {
+    "id": 130,
+    "borrowerName": "Alice",
+    "amount": 9305,
+    "status": "Rejected",
+    "closeDate": "2025-05-29"
+  },
+  {
+    "id": 131,
+    "borrowerName": "Alice",
+    "amount": 27184,
+    "status": "Pending",
+    "closeDate": "2024-02-05"
+  },
+  {
+    "id": 132,
+    "borrowerName": "Ian",
+    "amount": 45982,
+    "status": "Closed",
+    "closeDate": "2024-02-07"
+  },
+  {
+    "id": 133,
+    "borrowerName": "David",
+    "amount": 13693,
+    "status": "Rejected",
+    "closeDate": "2024-09-05"
+  },
+  {
+    "id": 134,
+    "borrowerName": "Alice",
+    "amount": 12044,
+    "status": "Rejected",
+    "closeDate": "2025-04-06"
+  },
+  {
+    "id": 135,
+    "borrowerName": "Grace",
+    "amount": 45148,
+    "status": "Closed",
+    "closeDate": "2025-07-10"
+  },
+  {
+    "id": 136,
+    "borrowerName": "Eva",
+    "amount": 15503,
+    "status": "Rejected",
+    "closeDate": "2025-04-21"
+  },
+  {
+    "id": 137,
+    "borrowerName": "Eva",
+    "amount": 41992,
+    "status": "Closed",
+    "closeDate": "2024-11-12"
+  },
+  {
+    "id": 138,
+    "borrowerName": "Grace",
+    "amount": 38874,
+    "status": "Closed",
+    "closeDate": "2025-07-27"
+  },
+  {
+    "id": 139,
+    "borrowerName": "Ian",
+    "amount": 37537,
+    "status": "Rejected",
+    "closeDate": "2025-06-28"
+  },
+  {
+    "id": 140,
+    "borrowerName": "Charlie",
+    "amount": 32044,
+    "status": "Approved",
+    "closeDate": "2025-06-20"
+  },
+  {
+    "id": 141,
+    "borrowerName": "Grace",
+    "amount": 13698,
+    "status": "Rejected",
+    "closeDate": "2024-01-15"
+  },
+  {
+    "id": 142,
+    "borrowerName": "Jack",
+    "amount": 38125,
+    "status": "Rejected",
+    "closeDate": "2024-04-27"
+  },
+  {
+    "id": 143,
+    "borrowerName": "Alice",
+    "amount": 25173,
+    "status": "Closed",
+    "closeDate": "2025-10-09"
+  },
+  {
+    "id": 144,
+    "borrowerName": "Eva",
+    "amount": 9234,
+    "status": "Closed",
+    "closeDate": "2025-04-05"
+  },
+  {
+    "id": 145,
+    "borrowerName": "Bob",
+    "amount": 22721,
+    "status": "Closed",
+    "closeDate": "2025-08-18"
+  },
+  {
+    "id": 146,
+    "borrowerName": "David",
+    "amount": 45449,
+    "status": "Pending",
+    "closeDate": "2024-10-27"
+  },
+  {
+    "id": 147,
+    "borrowerName": "Alice",
+    "amount": 16363,
+    "status": "Rejected",
+    "closeDate": "2025-06-19"
+  },
+  {
+    "id": 148,
+    "borrowerName": "Grace",
+    "amount": 49045,
+    "status": "Pending",
+    "closeDate": "2025-04-11"
+  },
+  {
+    "id": 149,
+    "borrowerName": "Eva",
+    "amount": 10386,
+    "status": "Approved",
+    "closeDate": "2025-07-13"
+  },
+  {
+    "id": 150,
+    "borrowerName": "Charlie",
+    "amount": 29497,
+    "status": "Closed",
+    "closeDate": "2025-04-09"
+  },
+  {
+    "id": 151,
+    "borrowerName": "Grace",
+    "amount": 43179,
+    "status": "Closed",
+    "closeDate": "2025-06-03"
+  },
+  {
+    "id": 152,
+    "borrowerName": "Bob",
+    "amount": 24910,
+    "status": "Pending",
+    "closeDate": "2024-03-09"
+  },
+  {
+    "id": 153,
+    "borrowerName": "Jack",
+    "amount": 47704,
+    "status": "Pending",
+    "closeDate": "2024-09-22"
+  },
+  {
+    "id": 154,
+    "borrowerName": "Ian",
+    "amount": 43848,
+    "status": "Pending",
+    "closeDate": "2025-03-25"
+  },
+  {
+    "id": 155,
+    "borrowerName": "Charlie",
+    "amount": 42683,
+    "status": "Closed",
+    "closeDate": "2024-06-06"
+  },
+  {
+    "id": 156,
+    "borrowerName": "Helen",
+    "amount": 2597,
+    "status": "Rejected",
+    "closeDate": "2025-12-01"
+  },
+  {
+    "id": 157,
+    "borrowerName": "David",
+    "amount": 43106,
+    "status": "Closed",
+    "closeDate": "2024-02-26"
+  },
+  {
+    "id": 158,
+    "borrowerName": "Bob",
+    "amount": 13567,
+    "status": "Closed",
+    "closeDate": "2024-05-18"
+  },
+  {
+    "id": 159,
+    "borrowerName": "Bob",
+    "amount": 13931,
+    "status": "Pending",
+    "closeDate": "2025-06-13"
+  },
+  {
+    "id": 160,
+    "borrowerName": "David",
+    "amount": 4456,
+    "status": "Pending",
+    "closeDate": "2024-11-20"
+  },
+  {
+    "id": 161,
+    "borrowerName": "Bob",
+    "amount": 4812,
+    "status": "Pending",
+    "closeDate": "2024-09-27"
+  },
+  {
+    "id": 162,
+    "borrowerName": "Charlie",
+    "amount": 14082,
+    "status": "Pending",
+    "closeDate": "2025-08-27"
+  },
+  {
+    "id": 163,
+    "borrowerName": "Frank",
+    "amount": 43156,
+    "status": "Approved",
+    "closeDate": "2024-01-13"
+  },
+  {
+    "id": 164,
+    "borrowerName": "Eva",
+    "amount": 1451,
+    "status": "Closed",
+    "closeDate": "2025-02-24"
+  },
+  {
+    "id": 165,
+    "borrowerName": "Bob",
+    "amount": 10949,
+    "status": "Closed",
+    "closeDate": "2024-10-08"
+  },
+  {
+    "id": 166,
+    "borrowerName": "Ian",
+    "amount": 43708,
+    "status": "Closed",
+    "closeDate": "2025-06-16"
+  },
+  {
+    "id": 167,
+    "borrowerName": "Grace",
+    "amount": 37265,
+    "status": "Closed",
+    "closeDate": "2025-01-12"
+  },
+  {
+    "id": 168,
+    "borrowerName": "Ian",
+    "amount": 39394,
+    "status": "Approved",
+    "closeDate": "2025-04-30"
+  },
+  {
+    "id": 169,
+    "borrowerName": "Eva",
+    "amount": 22174,
+    "status": "Rejected",
+    "closeDate": "2025-01-12"
+  },
+  {
+    "id": 170,
+    "borrowerName": "Eva",
+    "amount": 17478,
+    "status": "Closed",
+    "closeDate": "2024-02-08"
+  },
+  {
+    "id": 171,
+    "borrowerName": "David",
+    "amount": 35215,
+    "status": "Rejected",
+    "closeDate": "2024-05-21"
+  },
+  {
+    "id": 172,
+    "borrowerName": "Alice",
+    "amount": 6266,
+    "status": "Pending",
+    "closeDate": "2024-06-30"
+  },
+  {
+    "id": 173,
+    "borrowerName": "David",
+    "amount": 9608,
+    "status": "Closed",
+    "closeDate": "2025-11-17"
+  },
+  {
+    "id": 174,
+    "borrowerName": "Ian",
+    "amount": 15260,
+    "status": "Rejected",
+    "closeDate": "2024-04-09"
+  },
+  {
+    "id": 175,
+    "borrowerName": "Grace",
+    "amount": 46925,
+    "status": "Pending",
+    "closeDate": "2024-12-20"
+  },
+  {
+    "id": 176,
+    "borrowerName": "Grace",
+    "amount": 28398,
+    "status": "Rejected",
+    "closeDate": "2024-12-04"
+  },
+  {
+    "id": 177,
+    "borrowerName": "Frank",
+    "amount": 41725,
+    "status": "Rejected",
+    "closeDate": "2025-06-13"
+  },
+  {
+    "id": 178,
+    "borrowerName": "Charlie",
+    "amount": 10483,
+    "status": "Rejected",
+    "closeDate": "2024-05-21"
+  },
+  {
+    "id": 179,
+    "borrowerName": "Frank",
+    "amount": 16182,
+    "status": "Rejected",
+    "closeDate": "2025-07-03"
+  },
+  {
+    "id": 180,
+    "borrowerName": "Frank",
+    "amount": 42646,
+    "status": "Pending",
+    "closeDate": "2025-02-15"
+  },
+  {
+    "id": 181,
+    "borrowerName": "Eva",
+    "amount": 4279,
+    "status": "Rejected",
+    "closeDate": "2025-07-16"
+  },
+  {
+    "id": 182,
+    "borrowerName": "Alice",
+    "amount": 24290,
+    "status": "Closed",
+    "closeDate": "2025-09-07"
+  },
+  {
+    "id": 183,
+    "borrowerName": "Eva",
+    "amount": 9651,
+    "status": "Rejected",
+    "closeDate": "2024-12-08"
+  },
+  {
+    "id": 184,
+    "borrowerName": "Bob",
+    "amount": 2151,
+    "status": "Pending",
+    "closeDate": "2025-03-03"
+  },
+  {
+    "id": 185,
+    "borrowerName": "Bob",
+    "amount": 49993,
+    "status": "Rejected",
+    "closeDate": "2024-08-19"
+  },
+  {
+    "id": 186,
+    "borrowerName": "Ian",
+    "amount": 23123,
+    "status": "Rejected",
+    "closeDate": "2024-06-22"
+  },
+  {
+    "id": 187,
+    "borrowerName": "Alice",
+    "amount": 32361,
+    "status": "Approved",
+    "closeDate": "2024-11-07"
+  },
+  {
+    "id": 188,
+    "borrowerName": "Bob",
+    "amount": 19207,
+    "status": "Pending",
+    "closeDate": "2025-03-02"
+  },
+  {
+    "id": 189,
+    "borrowerName": "Bob",
+    "amount": 12357,
+    "status": "Closed",
+    "closeDate": "2025-10-05"
+  },
+  {
+    "id": 190,
+    "borrowerName": "Charlie",
+    "amount": 11506,
+    "status": "Pending",
+    "closeDate": "2025-05-18"
+  },
+  {
+    "id": 191,
+    "borrowerName": "Helen",
+    "amount": 18483,
+    "status": "Closed",
+    "closeDate": "2025-10-12"
+  },
+  {
+    "id": 192,
+    "borrowerName": "Bob",
+    "amount": 27875,
+    "status": "Rejected",
+    "closeDate": "2024-04-30"
+  },
+  {
+    "id": 193,
+    "borrowerName": "Eva",
+    "amount": 14971,
+    "status": "Approved",
+    "closeDate": "2024-05-19"
+  },
+  {
+    "id": 194,
+    "borrowerName": "Ian",
+    "amount": 36685,
+    "status": "Closed",
+    "closeDate": "2025-05-18"
+  },
+  {
+    "id": 195,
+    "borrowerName": "Alice",
+    "amount": 28762,
+    "status": "Approved",
+    "closeDate": "2024-09-27"
+  },
+  {
+    "id": 196,
+    "borrowerName": "Helen",
+    "amount": 4638,
+    "status": "Rejected",
+    "closeDate": "2025-06-29"
+  },
+  {
+    "id": 197,
+    "borrowerName": "Frank",
+    "amount": 5096,
+    "status": "Pending",
+    "closeDate": "2024-08-18"
+  },
+  {
+    "id": 198,
+    "borrowerName": "Eva",
+    "amount": 17795,
+    "status": "Rejected",
+    "closeDate": "2025-07-18"
+  },
+  {
+    "id": 199,
+    "borrowerName": "Eva",
+    "amount": 48565,
+    "status": "Rejected",
+    "closeDate": "2024-10-27"
+  },
+  {
+    "id": 200,
+    "borrowerName": "Charlie",
+    "amount": 13158,
+    "status": "Approved",
+    "closeDate": "2025-04-15"
+  },
+  {
+    "id": 201,
+    "borrowerName": "Jack",
+    "amount": 30359,
+    "status": "Pending",
+    "closeDate": "2024-02-11"
+  },
+  {
+    "id": 202,
+    "borrowerName": "Helen",
+    "amount": 5499,
+    "status": "Approved",
+    "closeDate": "2024-10-30"
+  },
+  {
+    "id": 203,
+    "borrowerName": "Bob",
+    "amount": 16086,
+    "status": "Pending",
+    "closeDate": "2024-01-01"
+  },
+  {
+    "id": 204,
+    "borrowerName": "Jack",
+    "amount": 6609,
+    "status": "Closed",
+    "closeDate": "2025-07-21"
+  },
+  {
+    "id": 205,
+    "borrowerName": "Helen",
+    "amount": 35344,
+    "status": "Pending",
+    "closeDate": "2024-08-07"
+  },
+  {
+    "id": 206,
+    "borrowerName": "Ian",
+    "amount": 45189,
+    "status": "Pending",
+    "closeDate": "2024-06-11"
+  },
+  {
+    "id": 207,
+    "borrowerName": "Bob",
+    "amount": 21530,
+    "status": "Closed",
+    "closeDate": "2025-01-08"
+  },
+  {
+    "id": 208,
+    "borrowerName": "Jack",
+    "amount": 41770,
+    "status": "Rejected",
+    "closeDate": "2024-11-03"
+  },
+  {
+    "id": 209,
+    "borrowerName": "Helen",
+    "amount": 48770,
+    "status": "Rejected",
+    "closeDate": "2024-06-18"
+  },
+  {
+    "id": 210,
+    "borrowerName": "Jack",
+    "amount": 30375,
+    "status": "Rejected",
+    "closeDate": "2024-10-31"
+  },
+  {
+    "id": 211,
+    "borrowerName": "Grace",
+    "amount": 23887,
+    "status": "Closed",
+    "closeDate": "2025-10-25"
+  },
+  {
+    "id": 212,
+    "borrowerName": "Helen",
+    "amount": 38180,
+    "status": "Approved",
+    "closeDate": "2024-02-24"
+  },
+  {
+    "id": 213,
+    "borrowerName": "Alice",
+    "amount": 29718,
+    "status": "Closed",
+    "closeDate": "2025-10-21"
+  },
+  {
+    "id": 214,
+    "borrowerName": "Ian",
+    "amount": 6188,
+    "status": "Closed",
+    "closeDate": "2025-04-13"
+  },
+  {
+    "id": 215,
+    "borrowerName": "Charlie",
+    "amount": 18275,
+    "status": "Approved",
+    "closeDate": "2025-07-20"
+  },
+  {
+    "id": 216,
+    "borrowerName": "Jack",
+    "amount": 40569,
+    "status": "Approved",
+    "closeDate": "2025-11-22"
+  },
+  {
+    "id": 217,
+    "borrowerName": "Alice",
+    "amount": 34845,
+    "status": "Approved",
+    "closeDate": "2025-07-27"
+  },
+  {
+    "id": 218,
+    "borrowerName": "Bob",
+    "amount": 5278,
+    "status": "Closed",
+    "closeDate": "2025-02-17"
+  },
+  {
+    "id": 219,
+    "borrowerName": "Ian",
+    "amount": 34527,
+    "status": "Approved",
+    "closeDate": "2025-02-27"
+  },
+  {
+    "id": 220,
+    "borrowerName": "David",
+    "amount": 2934,
+    "status": "Closed",
+    "closeDate": "2025-04-27"
+  },
+  {
+    "id": 221,
+    "borrowerName": "Grace",
+    "amount": 48906,
+    "status": "Approved",
+    "closeDate": "2024-03-25"
+  },
+  {
+    "id": 222,
+    "borrowerName": "Charlie",
+    "amount": 11327,
+    "status": "Rejected",
+    "closeDate": "2025-04-08"
+  },
+  {
+    "id": 223,
+    "borrowerName": "Grace",
+    "amount": 6014,
+    "status": "Approved",
+    "closeDate": "2024-08-09"
+  },
+  {
+    "id": 224,
+    "borrowerName": "Helen",
+    "amount": 17988,
+    "status": "Closed",
+    "closeDate": "2025-11-16"
+  },
+  {
+    "id": 225,
+    "borrowerName": "Charlie",
+    "amount": 44120,
+    "status": "Pending",
+    "closeDate": "2025-06-13"
+  },
+  {
+    "id": 226,
+    "borrowerName": "Jack",
+    "amount": 8955,
+    "status": "Pending",
+    "closeDate": "2025-06-25"
+  },
+  {
+    "id": 227,
+    "borrowerName": "Helen",
+    "amount": 22554,
+    "status": "Approved",
+    "closeDate": "2025-05-04"
+  },
+  {
+    "id": 228,
+    "borrowerName": "Ian",
+    "amount": 26499,
+    "status": "Approved",
+    "closeDate": "2025-08-17"
+  },
+  {
+    "id": 229,
+    "borrowerName": "Frank",
+    "amount": 38783,
+    "status": "Closed",
+    "closeDate": "2024-09-01"
+  },
+  {
+    "id": 230,
+    "borrowerName": "Alice",
+    "amount": 11974,
+    "status": "Rejected",
+    "closeDate": "2024-05-22"
+  },
+  {
+    "id": 231,
+    "borrowerName": "Eva",
+    "amount": 46466,
+    "status": "Pending",
+    "closeDate": "2025-04-27"
+  },
+  {
+    "id": 232,
+    "borrowerName": "Eva",
+    "amount": 38085,
+    "status": "Approved",
+    "closeDate": "2025-11-29"
+  },
+  {
+    "id": 233,
+    "borrowerName": "Alice",
+    "amount": 8808,
+    "status": "Rejected",
+    "closeDate": "2024-10-09"
+  },
+  {
+    "id": 234,
+    "borrowerName": "Charlie",
+    "amount": 38333,
+    "status": "Approved",
+    "closeDate": "2024-09-01"
+  },
+  {
+    "id": 235,
+    "borrowerName": "Ian",
+    "amount": 1059,
+    "status": "Rejected",
+    "closeDate": "2024-02-13"
+  },
+  {
+    "id": 236,
+    "borrowerName": "David",
+    "amount": 25167,
+    "status": "Closed",
+    "closeDate": "2024-09-25"
+  },
+  {
+    "id": 237,
+    "borrowerName": "Alice",
+    "amount": 44739,
+    "status": "Pending",
+    "closeDate": "2025-10-13"
+  },
+  {
+    "id": 238,
+    "borrowerName": "David",
+    "amount": 6303,
+    "status": "Approved",
+    "closeDate": "2025-05-09"
+  },
+  {
+    "id": 239,
+    "borrowerName": "Charlie",
+    "amount": 39440,
+    "status": "Closed",
+    "closeDate": "2025-07-15"
+  },
+  {
+    "id": 240,
+    "borrowerName": "Grace",
+    "amount": 45766,
+    "status": "Approved",
+    "closeDate": "2025-11-26"
+  },
+  {
+    "id": 241,
+    "borrowerName": "Charlie",
+    "amount": 29035,
+    "status": "Closed",
+    "closeDate": "2024-05-21"
+  },
+  {
+    "id": 242,
+    "borrowerName": "Helen",
+    "amount": 4161,
+    "status": "Rejected",
+    "closeDate": "2025-11-27"
+  },
+  {
+    "id": 243,
+    "borrowerName": "Frank",
+    "amount": 20242,
+    "status": "Pending",
+    "closeDate": "2024-06-28"
+  },
+  {
+    "id": 244,
+    "borrowerName": "Ian",
+    "amount": 7465,
+    "status": "Pending",
+    "closeDate": "2025-11-07"
+  },
+  {
+    "id": 245,
+    "borrowerName": "David",
+    "amount": 8687,
+    "status": "Approved",
+    "closeDate": "2025-05-08"
+  },
+  {
+    "id": 246,
+    "borrowerName": "Alice",
+    "amount": 13482,
+    "status": "Rejected",
+    "closeDate": "2024-08-25"
+  },
+  {
+    "id": 247,
+    "borrowerName": "Jack",
+    "amount": 1704,
+    "status": "Approved",
+    "closeDate": "2025-11-19"
+  },
+  {
+    "id": 248,
+    "borrowerName": "Alice",
+    "amount": 46637,
+    "status": "Pending",
+    "closeDate": "2025-03-12"
+  },
+  {
+    "id": 249,
+    "borrowerName": "Ian",
+    "amount": 2224,
+    "status": "Closed",
+    "closeDate": "2024-01-02"
+  },
+  {
+    "id": 250,
+    "borrowerName": "Charlie",
+    "amount": 7444,
+    "status": "Rejected",
+    "closeDate": "2024-03-14"
+  },
+  {
+    "id": 251,
+    "borrowerName": "Bob",
+    "amount": 42548,
+    "status": "Closed",
+    "closeDate": "2024-03-19"
+  },
+  {
+    "id": 252,
+    "borrowerName": "Bob",
+    "amount": 10589,
+    "status": "Closed",
+    "closeDate": "2025-08-23"
+  },
+  {
+    "id": 253,
+    "borrowerName": "Charlie",
+    "amount": 39288,
+    "status": "Approved",
+    "closeDate": "2025-11-05"
+  },
+  {
+    "id": 254,
+    "borrowerName": "Alice",
+    "amount": 33411,
+    "status": "Closed",
+    "closeDate": "2024-07-08"
+  },
+  {
+    "id": 255,
+    "borrowerName": "Bob",
+    "amount": 23358,
+    "status": "Closed",
+    "closeDate": "2025-08-27"
+  },
+  {
+    "id": 256,
+    "borrowerName": "Jack",
+    "amount": 45299,
+    "status": "Approved",
+    "closeDate": "2024-02-22"
+  },
+  {
+    "id": 257,
+    "borrowerName": "Frank",
+    "amount": 34044,
+    "status": "Rejected",
+    "closeDate": "2025-03-30"
+  },
+  {
+    "id": 258,
+    "borrowerName": "Eva",
+    "amount": 25675,
+    "status": "Closed",
+    "closeDate": "2024-04-22"
+  },
+  {
+    "id": 259,
+    "borrowerName": "Eva",
+    "amount": 28225,
+    "status": "Rejected",
+    "closeDate": "2024-02-16"
+  },
+  {
+    "id": 260,
+    "borrowerName": "Frank",
+    "amount": 34067,
+    "status": "Approved",
+    "closeDate": "2025-05-31"
+  },
+  {
+    "id": 261,
+    "borrowerName": "Ian",
+    "amount": 28576,
+    "status": "Closed",
+    "closeDate": "2024-09-14"
+  },
+  {
+    "id": 262,
+    "borrowerName": "Alice",
+    "amount": 43477,
+    "status": "Closed",
+    "closeDate": "2024-04-17"
+  },
+  {
+    "id": 263,
+    "borrowerName": "Helen",
+    "amount": 23620,
+    "status": "Closed",
+    "closeDate": "2024-09-18"
+  },
+  {
+    "id": 264,
+    "borrowerName": "Ian",
+    "amount": 37570,
+    "status": "Closed",
+    "closeDate": "2024-09-21"
+  },
+  {
+    "id": 265,
+    "borrowerName": "Jack",
+    "amount": 28227,
+    "status": "Closed",
+    "closeDate": "2025-08-28"
+  },
+  {
+    "id": 266,
+    "borrowerName": "Eva",
+    "amount": 17202,
+    "status": "Approved",
+    "closeDate": "2025-02-10"
+  },
+  {
+    "id": 267,
+    "borrowerName": "Ian",
+    "amount": 49411,
+    "status": "Rejected",
+    "closeDate": "2024-01-07"
+  },
+  {
+    "id": 268,
+    "borrowerName": "Eva",
+    "amount": 13806,
+    "status": "Rejected",
+    "closeDate": "2025-09-02"
+  },
+  {
+    "id": 269,
+    "borrowerName": "Helen",
+    "amount": 49128,
+    "status": "Approved",
+    "closeDate": "2024-09-25"
+  },
+  {
+    "id": 270,
+    "borrowerName": "Alice",
+    "amount": 31621,
+    "status": "Closed",
+    "closeDate": "2024-11-07"
+  },
+  {
+    "id": 271,
+    "borrowerName": "Ian",
+    "amount": 49817,
+    "status": "Approved",
+    "closeDate": "2025-07-03"
+  },
+  {
+    "id": 272,
+    "borrowerName": "Bob",
+    "amount": 44541,
+    "status": "Rejected",
+    "closeDate": "2024-05-30"
+  },
+  {
+    "id": 273,
+    "borrowerName": "Grace",
+    "amount": 18381,
+    "status": "Rejected",
+    "closeDate": "2025-11-15"
+  },
+  {
+    "id": 274,
+    "borrowerName": "Helen",
+    "amount": 43709,
+    "status": "Approved",
+    "closeDate": "2024-05-20"
+  },
+  {
+    "id": 275,
+    "borrowerName": "Jack",
+    "amount": 5027,
+    "status": "Pending",
+    "closeDate": "2025-10-28"
+  },
+  {
+    "id": 276,
+    "borrowerName": "Helen",
+    "amount": 45650,
+    "status": "Closed",
+    "closeDate": "2024-04-25"
+  },
+  {
+    "id": 277,
+    "borrowerName": "Charlie",
+    "amount": 11490,
+    "status": "Rejected",
+    "closeDate": "2025-02-15"
+  },
+  {
+    "id": 278,
+    "borrowerName": "Ian",
+    "amount": 11894,
+    "status": "Approved",
+    "closeDate": "2025-03-24"
+  },
+  {
+    "id": 279,
+    "borrowerName": "Frank",
+    "amount": 40061,
+    "status": "Approved",
+    "closeDate": "2025-10-05"
+  },
+  {
+    "id": 280,
+    "borrowerName": "Frank",
+    "amount": 23145,
+    "status": "Pending",
+    "closeDate": "2025-02-24"
+  },
+  {
+    "id": 281,
+    "borrowerName": "Ian",
+    "amount": 28876,
+    "status": "Approved",
+    "closeDate": "2025-09-12"
+  },
+  {
+    "id": 282,
+    "borrowerName": "Ian",
+    "amount": 18282,
+    "status": "Rejected",
+    "closeDate": "2024-06-24"
+  },
+  {
+    "id": 283,
+    "borrowerName": "Helen",
+    "amount": 15166,
+    "status": "Pending",
+    "closeDate": "2024-04-11"
+  },
+  {
+    "id": 284,
+    "borrowerName": "Jack",
+    "amount": 25031,
+    "status": "Pending",
+    "closeDate": "2025-02-03"
+  },
+  {
+    "id": 285,
+    "borrowerName": "Jack",
+    "amount": 42892,
+    "status": "Closed",
+    "closeDate": "2024-10-03"
+  },
+  {
+    "id": 286,
+    "borrowerName": "Jack",
+    "amount": 35221,
+    "status": "Approved",
+    "closeDate": "2024-05-14"
+  },
+  {
+    "id": 287,
+    "borrowerName": "Helen",
+    "amount": 15993,
+    "status": "Pending",
+    "closeDate": "2024-08-10"
+  },
+  {
+    "id": 288,
+    "borrowerName": "Eva",
+    "amount": 4098,
+    "status": "Closed",
+    "closeDate": "2025-01-10"
+  },
+  {
+    "id": 289,
+    "borrowerName": "Frank",
+    "amount": 39274,
+    "status": "Closed",
+    "closeDate": "2024-05-03"
+  },
+  {
+    "id": 290,
+    "borrowerName": "Jack",
+    "amount": 11090,
+    "status": "Closed",
+    "closeDate": "2024-03-01"
+  },
+  {
+    "id": 291,
+    "borrowerName": "Helen",
+    "amount": 33645,
+    "status": "Rejected",
+    "closeDate": "2025-01-25"
+  },
+  {
+    "id": 292,
+    "borrowerName": "Ian",
+    "amount": 28450,
+    "status": "Closed",
+    "closeDate": "2025-03-07"
+  },
+  {
+    "id": 293,
+    "borrowerName": "Alice",
+    "amount": 41263,
+    "status": "Pending",
+    "closeDate": "2025-11-30"
+  },
+  {
+    "id": 294,
+    "borrowerName": "David",
+    "amount": 29127,
+    "status": "Pending",
+    "closeDate": "2024-12-19"
+  },
+  {
+    "id": 295,
+    "borrowerName": "Alice",
+    "amount": 38195,
+    "status": "Pending",
+    "closeDate": "2025-12-01"
+  },
+  {
+    "id": 296,
+    "borrowerName": "Alice",
+    "amount": 49647,
+    "status": "Rejected",
+    "closeDate": "2025-11-26"
+  },
+  {
+    "id": 297,
+    "borrowerName": "Ian",
+    "amount": 34863,
+    "status": "Pending",
+    "closeDate": "2025-10-15"
+  },
+  {
+    "id": 298,
+    "borrowerName": "Ian",
+    "amount": 46525,
+    "status": "Approved",
+    "closeDate": "2024-10-05"
+  },
+  {
+    "id": 299,
+    "borrowerName": "David",
+    "amount": 24010,
+    "status": "Rejected",
+    "closeDate": "2024-11-28"
+  },
+  {
+    "id": 300,
+    "borrowerName": "Eva",
+    "amount": 14648,
+    "status": "Closed",
+    "closeDate": "2025-03-13"
+  },
+  {
+    "id": 301,
+    "borrowerName": "Helen",
+    "amount": 44347,
+    "status": "Rejected",
+    "closeDate": "2025-05-02"
+  },
+  {
+    "id": 302,
+    "borrowerName": "Ian",
+    "amount": 22264,
+    "status": "Pending",
+    "closeDate": "2025-01-11"
+  },
+  {
+    "id": 303,
+    "borrowerName": "Charlie",
+    "amount": 10199,
+    "status": "Rejected",
+    "closeDate": "2025-05-15"
+  },
+  {
+    "id": 304,
+    "borrowerName": "Alice",
+    "amount": 20504,
+    "status": "Closed",
+    "closeDate": "2025-10-12"
+  },
+  {
+    "id": 305,
+    "borrowerName": "Bob",
+    "amount": 41102,
+    "status": "Rejected",
+    "closeDate": "2024-09-08"
+  },
+  {
+    "id": 306,
+    "borrowerName": "Alice",
+    "amount": 5028,
+    "status": "Pending",
+    "closeDate": "2024-02-07"
+  },
+  {
+    "id": 307,
+    "borrowerName": "Ian",
+    "amount": 40711,
+    "status": "Pending",
+    "closeDate": "2024-09-23"
+  },
+  {
+    "id": 308,
+    "borrowerName": "Grace",
+    "amount": 19939,
+    "status": "Approved",
+    "closeDate": "2024-04-20"
+  },
+  {
+    "id": 309,
+    "borrowerName": "Charlie",
+    "amount": 10511,
+    "status": "Rejected",
+    "closeDate": "2024-09-19"
+  },
+  {
+    "id": 310,
+    "borrowerName": "Grace",
+    "amount": 24099,
+    "status": "Rejected",
+    "closeDate": "2025-05-20"
+  },
+  {
+    "id": 311,
+    "borrowerName": "Alice",
+    "amount": 7154,
+    "status": "Closed",
+    "closeDate": "2024-02-17"
+  },
+  {
+    "id": 312,
+    "borrowerName": "Alice",
+    "amount": 6530,
+    "status": "Rejected",
+    "closeDate": "2024-01-07"
+  },
+  {
+    "id": 313,
+    "borrowerName": "Frank",
+    "amount": 13175,
+    "status": "Pending",
+    "closeDate": "2024-11-01"
+  },
+  {
+    "id": 314,
+    "borrowerName": "Jack",
+    "amount": 32464,
+    "status": "Rejected",
+    "closeDate": "2024-10-20"
+  },
+  {
+    "id": 315,
+    "borrowerName": "Alice",
+    "amount": 35787,
+    "status": "Closed",
+    "closeDate": "2025-02-08"
+  },
+  {
+    "id": 316,
+    "borrowerName": "David",
+    "amount": 7804,
+    "status": "Approved",
+    "closeDate": "2025-03-12"
+  },
+  {
+    "id": 317,
+    "borrowerName": "Eva",
+    "amount": 3622,
+    "status": "Rejected",
+    "closeDate": "2025-01-17"
+  },
+  {
+    "id": 318,
+    "borrowerName": "Jack",
+    "amount": 11688,
+    "status": "Pending",
+    "closeDate": "2025-08-04"
+  },
+  {
+    "id": 319,
+    "borrowerName": "Bob",
+    "amount": 31242,
+    "status": "Pending",
+    "closeDate": "2025-03-31"
+  },
+  {
+    "id": 320,
+    "borrowerName": "Frank",
+    "amount": 35147,
+    "status": "Pending",
+    "closeDate": "2024-02-21"
+  },
+  {
+    "id": 321,
+    "borrowerName": "Bob",
+    "amount": 31766,
+    "status": "Rejected",
+    "closeDate": "2025-09-11"
+  },
+  {
+    "id": 322,
+    "borrowerName": "Alice",
+    "amount": 24115,
+    "status": "Approved",
+    "closeDate": "2025-06-05"
+  },
+  {
+    "id": 323,
+    "borrowerName": "Alice",
+    "amount": 37055,
+    "status": "Approved",
+    "closeDate": "2024-06-12"
+  },
+  {
+    "id": 324,
+    "borrowerName": "Charlie",
+    "amount": 28947,
+    "status": "Rejected",
+    "closeDate": "2024-09-03"
+  },
+  {
+    "id": 325,
+    "borrowerName": "Jack",
+    "amount": 16822,
+    "status": "Approved",
+    "closeDate": "2024-06-30"
+  },
+  {
+    "id": 326,
+    "borrowerName": "David",
+    "amount": 18392,
+    "status": "Approved",
+    "closeDate": "2025-01-28"
+  },
+  {
+    "id": 327,
+    "borrowerName": "Bob",
+    "amount": 22180,
+    "status": "Approved",
+    "closeDate": "2024-04-24"
+  },
+  {
+    "id": 328,
+    "borrowerName": "Helen",
+    "amount": 46225,
+    "status": "Rejected",
+    "closeDate": "2024-02-17"
+  },
+  {
+    "id": 329,
+    "borrowerName": "Grace",
+    "amount": 8620,
+    "status": "Pending",
+    "closeDate": "2024-12-16"
+  },
+  {
+    "id": 330,
+    "borrowerName": "Ian",
+    "amount": 16885,
+    "status": "Pending",
+    "closeDate": "2025-06-07"
+  },
+  {
+    "id": 331,
+    "borrowerName": "Alice",
+    "amount": 25618,
+    "status": "Rejected",
+    "closeDate": "2025-06-12"
+  },
+  {
+    "id": 332,
+    "borrowerName": "Helen",
+    "amount": 25873,
+    "status": "Approved",
+    "closeDate": "2024-03-13"
+  },
+  {
+    "id": 333,
+    "borrowerName": "Jack",
+    "amount": 42073,
+    "status": "Pending",
+    "closeDate": "2024-07-02"
+  },
+  {
+    "id": 334,
+    "borrowerName": "David",
+    "amount": 5183,
+    "status": "Closed",
+    "closeDate": "2024-10-11"
+  },
+  {
+    "id": 335,
+    "borrowerName": "David",
+    "amount": 38841,
+    "status": "Approved",
+    "closeDate": "2024-01-27"
+  },
+  {
+    "id": 336,
+    "borrowerName": "Jack",
+    "amount": 29064,
+    "status": "Closed",
+    "closeDate": "2025-01-29"
+  },
+  {
+    "id": 337,
+    "borrowerName": "Alice",
+    "amount": 27474,
+    "status": "Closed",
+    "closeDate": "2025-04-17"
+  },
+  {
+    "id": 338,
+    "borrowerName": "Ian",
+    "amount": 16530,
+    "status": "Rejected",
+    "closeDate": "2024-05-12"
+  },
+  {
+    "id": 339,
+    "borrowerName": "Bob",
+    "amount": 11711,
+    "status": "Pending",
+    "closeDate": "2024-02-20"
+  },
+  {
+    "id": 340,
+    "borrowerName": "Alice",
+    "amount": 17605,
+    "status": "Closed",
+    "closeDate": "2025-02-14"
+  },
+  {
+    "id": 341,
+    "borrowerName": "Jack",
+    "amount": 23090,
+    "status": "Approved",
+    "closeDate": "2024-04-28"
+  },
+  {
+    "id": 342,
+    "borrowerName": "Alice",
+    "amount": 3925,
+    "status": "Rejected",
+    "closeDate": "2025-05-29"
+  },
+  {
+    "id": 343,
+    "borrowerName": "Frank",
+    "amount": 32680,
+    "status": "Pending",
+    "closeDate": "2024-03-27"
+  },
+  {
+    "id": 344,
+    "borrowerName": "Frank",
+    "amount": 33239,
+    "status": "Rejected",
+    "closeDate": "2024-10-11"
+  },
+  {
+    "id": 345,
+    "borrowerName": "Bob",
+    "amount": 38001,
+    "status": "Approved",
+    "closeDate": "2025-10-12"
+  },
+  {
+    "id": 346,
+    "borrowerName": "Alice",
+    "amount": 24443,
+    "status": "Approved",
+    "closeDate": "2024-10-19"
+  },
+  {
+    "id": 347,
+    "borrowerName": "Grace",
+    "amount": 46126,
+    "status": "Closed",
+    "closeDate": "2025-11-16"
+  },
+  {
+    "id": 348,
+    "borrowerName": "Charlie",
+    "amount": 30930,
+    "status": "Pending",
+    "closeDate": "2024-05-28"
+  },
+  {
+    "id": 349,
+    "borrowerName": "Jack",
+    "amount": 17036,
+    "status": "Pending",
+    "closeDate": "2024-07-16"
+  },
+  {
+    "id": 350,
+    "borrowerName": "David",
+    "amount": 20192,
+    "status": "Rejected",
+    "closeDate": "2024-01-31"
+  },
+  {
+    "id": 351,
+    "borrowerName": "Grace",
+    "amount": 26568,
+    "status": "Closed",
+    "closeDate": "2025-07-22"
+  },
+  {
+    "id": 352,
+    "borrowerName": "Bob",
+    "amount": 31578,
+    "status": "Closed",
+    "closeDate": "2025-04-18"
+  },
+  {
+    "id": 353,
+    "borrowerName": "David",
+    "amount": 3839,
+    "status": "Closed",
+    "closeDate": "2025-11-30"
+  },
+  {
+    "id": 354,
+    "borrowerName": "Grace",
+    "amount": 17270,
+    "status": "Approved",
+    "closeDate": "2025-03-13"
+  },
+  {
+    "id": 355,
+    "borrowerName": "Grace",
+    "amount": 23128,
+    "status": "Rejected",
+    "closeDate": "2024-08-09"
+  },
+  {
+    "id": 356,
+    "borrowerName": "Alice",
+    "amount": 48103,
+    "status": "Rejected",
+    "closeDate": "2024-07-13"
+  },
+  {
+    "id": 357,
+    "borrowerName": "Helen",
+    "amount": 33315,
+    "status": "Rejected",
+    "closeDate": "2024-07-23"
+  },
+  {
+    "id": 358,
+    "borrowerName": "Eva",
+    "amount": 21283,
+    "status": "Closed",
+    "closeDate": "2025-05-04"
+  },
+  {
+    "id": 359,
+    "borrowerName": "Frank",
+    "amount": 17790,
+    "status": "Approved",
+    "closeDate": "2024-12-30"
+  },
+  {
+    "id": 360,
+    "borrowerName": "David",
+    "amount": 16158,
+    "status": "Pending",
+    "closeDate": "2024-08-07"
+  },
+  {
+    "id": 361,
+    "borrowerName": "Frank",
+    "amount": 1197,
+    "status": "Pending",
+    "closeDate": "2024-04-14"
+  },
+  {
+    "id": 362,
+    "borrowerName": "Jack",
+    "amount": 7421,
+    "status": "Closed",
+    "closeDate": "2025-05-29"
+  },
+  {
+    "id": 363,
+    "borrowerName": "Grace",
+    "amount": 36851,
+    "status": "Closed",
+    "closeDate": "2024-12-04"
+  },
+  {
+    "id": 364,
+    "borrowerName": "Frank",
+    "amount": 26453,
+    "status": "Approved",
+    "closeDate": "2024-01-24"
+  },
+  {
+    "id": 365,
+    "borrowerName": "Ian",
+    "amount": 29403,
+    "status": "Rejected",
+    "closeDate": "2025-10-13"
+  },
+  {
+    "id": 366,
+    "borrowerName": "Frank",
+    "amount": 31796,
+    "status": "Approved",
+    "closeDate": "2025-10-09"
+  },
+  {
+    "id": 367,
+    "borrowerName": "Charlie",
+    "amount": 10971,
+    "status": "Rejected",
+    "closeDate": "2025-05-30"
+  },
+  {
+    "id": 368,
+    "borrowerName": "Jack",
+    "amount": 6942,
+    "status": "Closed",
+    "closeDate": "2024-04-28"
+  },
+  {
+    "id": 369,
+    "borrowerName": "David",
+    "amount": 41493,
+    "status": "Pending",
+    "closeDate": "2025-09-03"
+  },
+  {
+    "id": 370,
+    "borrowerName": "Charlie",
+    "amount": 42183,
+    "status": "Rejected",
+    "closeDate": "2025-05-21"
+  },
+  {
+    "id": 371,
+    "borrowerName": "David",
+    "amount": 45819,
+    "status": "Rejected",
+    "closeDate": "2025-08-10"
+  },
+  {
+    "id": 372,
+    "borrowerName": "Ian",
+    "amount": 45813,
+    "status": "Approved",
+    "closeDate": "2024-10-09"
+  },
+  {
+    "id": 373,
+    "borrowerName": "Helen",
+    "amount": 46610,
+    "status": "Approved",
+    "closeDate": "2024-04-19"
+  },
+  {
+    "id": 374,
+    "borrowerName": "Alice",
+    "amount": 6918,
+    "status": "Pending",
+    "closeDate": "2024-10-12"
+  },
+  {
+    "id": 375,
+    "borrowerName": "Eva",
+    "amount": 35010,
+    "status": "Closed",
+    "closeDate": "2025-07-25"
+  },
+  {
+    "id": 376,
+    "borrowerName": "Bob",
+    "amount": 2773,
+    "status": "Pending",
+    "closeDate": "2024-07-01"
+  },
+  {
+    "id": 377,
+    "borrowerName": "Eva",
+    "amount": 42789,
+    "status": "Pending",
+    "closeDate": "2025-02-21"
+  },
+  {
+    "id": 378,
+    "borrowerName": "David",
+    "amount": 49905,
+    "status": "Rejected",
+    "closeDate": "2024-08-01"
+  },
+  {
+    "id": 379,
+    "borrowerName": "Frank",
+    "amount": 26847,
+    "status": "Approved",
+    "closeDate": "2025-06-03"
+  },
+  {
+    "id": 380,
+    "borrowerName": "Helen",
+    "amount": 4124,
+    "status": "Pending",
+    "closeDate": "2025-10-24"
+  },
+  {
+    "id": 381,
+    "borrowerName": "Grace",
+    "amount": 13592,
+    "status": "Rejected",
+    "closeDate": "2025-08-02"
+  },
+  {
+    "id": 382,
+    "borrowerName": "Frank",
+    "amount": 24276,
+    "status": "Rejected",
+    "closeDate": "2024-02-27"
+  },
+  {
+    "id": 383,
+    "borrowerName": "Frank",
+    "amount": 29881,
+    "status": "Approved",
+    "closeDate": "2025-10-23"
+  },
+  {
+    "id": 384,
+    "borrowerName": "Ian",
+    "amount": 32290,
+    "status": "Closed",
+    "closeDate": "2024-04-25"
+  },
+  {
+    "id": 385,
+    "borrowerName": "Charlie",
+    "amount": 1590,
+    "status": "Approved",
+    "closeDate": "2024-09-06"
+  },
+  {
+    "id": 386,
+    "borrowerName": "Alice",
+    "amount": 49278,
+    "status": "Rejected",
+    "closeDate": "2024-08-09"
+  },
+  {
+    "id": 387,
+    "borrowerName": "Helen",
+    "amount": 19606,
+    "status": "Rejected",
+    "closeDate": "2024-03-30"
+  },
+  {
+    "id": 388,
+    "borrowerName": "Eva",
+    "amount": 8833,
+    "status": "Approved",
+    "closeDate": "2024-06-28"
+  },
+  {
+    "id": 389,
+    "borrowerName": "Charlie",
+    "amount": 44220,
+    "status": "Pending",
+    "closeDate": "2025-02-09"
+  },
+  {
+    "id": 390,
+    "borrowerName": "Grace",
+    "amount": 43463,
+    "status": "Pending",
+    "closeDate": "2024-04-22"
+  },
+  {
+    "id": 391,
+    "borrowerName": "Alice",
+    "amount": 18172,
+    "status": "Closed",
+    "closeDate": "2024-12-20"
+  },
+  {
+    "id": 392,
+    "borrowerName": "Grace",
+    "amount": 19634,
+    "status": "Pending",
+    "closeDate": "2025-07-07"
+  },
+  {
+    "id": 393,
+    "borrowerName": "Ian",
+    "amount": 45207,
+    "status": "Pending",
+    "closeDate": "2024-09-23"
+  },
+  {
+    "id": 394,
+    "borrowerName": "Alice",
+    "amount": 43667,
+    "status": "Rejected",
+    "closeDate": "2024-02-05"
+  },
+  {
+    "id": 395,
+    "borrowerName": "Ian",
+    "amount": 48710,
+    "status": "Rejected",
+    "closeDate": "2024-11-18"
+  },
+  {
+    "id": 396,
+    "borrowerName": "David",
+    "amount": 6926,
+    "status": "Approved",
+    "closeDate": "2025-03-29"
+  },
+  {
+    "id": 397,
+    "borrowerName": "Grace",
+    "amount": 35324,
+    "status": "Pending",
+    "closeDate": "2024-10-31"
+  },
+  {
+    "id": 398,
+    "borrowerName": "Ian",
+    "amount": 24911,
+    "status": "Rejected",
+    "closeDate": "2025-02-25"
+  },
+  {
+    "id": 399,
+    "borrowerName": "Jack",
+    "amount": 7209,
+    "status": "Pending",
+    "closeDate": "2024-11-25"
+  },
+  {
+    "id": 400,
+    "borrowerName": "Bob",
+    "amount": 26829,
+    "status": "Approved",
+    "closeDate": "2024-03-10"
+  },
+  {
+    "id": 401,
+    "borrowerName": "Frank",
+    "amount": 19583,
+    "status": "Closed",
+    "closeDate": "2024-03-31"
+  },
+  {
+    "id": 402,
+    "borrowerName": "Charlie",
+    "amount": 38079,
+    "status": "Closed",
+    "closeDate": "2024-11-17"
+  },
+  {
+    "id": 403,
+    "borrowerName": "David",
+    "amount": 21424,
+    "status": "Closed",
+    "closeDate": "2024-02-28"
+  },
+  {
+    "id": 404,
+    "borrowerName": "Bob",
+    "amount": 41261,
+    "status": "Pending",
+    "closeDate": "2024-08-05"
+  },
+  {
+    "id": 405,
+    "borrowerName": "Charlie",
+    "amount": 21597,
+    "status": "Approved",
+    "closeDate": "2025-05-13"
+  },
+  {
+    "id": 406,
+    "borrowerName": "Charlie",
+    "amount": 6291,
+    "status": "Closed",
+    "closeDate": "2024-04-04"
+  },
+  {
+    "id": 407,
+    "borrowerName": "Grace",
+    "amount": 47630,
+    "status": "Closed",
+    "closeDate": "2024-02-07"
+  },
+  {
+    "id": 408,
+    "borrowerName": "Bob",
+    "amount": 37942,
+    "status": "Rejected",
+    "closeDate": "2025-06-17"
+  },
+  {
+    "id": 409,
+    "borrowerName": "Frank",
+    "amount": 29439,
+    "status": "Approved",
+    "closeDate": "2024-06-28"
+  },
+  {
+    "id": 410,
+    "borrowerName": "Alice",
+    "amount": 30951,
+    "status": "Closed",
+    "closeDate": "2025-02-17"
+  },
+  {
+    "id": 411,
+    "borrowerName": "Bob",
+    "amount": 21993,
+    "status": "Closed",
+    "closeDate": "2025-06-14"
+  },
+  {
+    "id": 412,
+    "borrowerName": "David",
+    "amount": 1944,
+    "status": "Pending",
+    "closeDate": "2024-10-31"
+  },
+  {
+    "id": 413,
+    "borrowerName": "Helen",
+    "amount": 9823,
+    "status": "Rejected",
+    "closeDate": "2025-08-01"
+  },
+  {
+    "id": 414,
+    "borrowerName": "Frank",
+    "amount": 25517,
+    "status": "Pending",
+    "closeDate": "2025-09-07"
+  },
+  {
+    "id": 415,
+    "borrowerName": "Helen",
+    "amount": 17975,
+    "status": "Pending",
+    "closeDate": "2025-02-10"
+  },
+  {
+    "id": 416,
+    "borrowerName": "David",
+    "amount": 4315,
+    "status": "Pending",
+    "closeDate": "2025-02-23"
+  },
+  {
+    "id": 417,
+    "borrowerName": "Jack",
+    "amount": 24837,
+    "status": "Pending",
+    "closeDate": "2024-10-02"
+  },
+  {
+    "id": 418,
+    "borrowerName": "Alice",
+    "amount": 23110,
+    "status": "Closed",
+    "closeDate": "2024-02-02"
+  },
+  {
+    "id": 419,
+    "borrowerName": "Helen",
+    "amount": 3124,
+    "status": "Approved",
+    "closeDate": "2024-02-05"
+  },
+  {
+    "id": 420,
+    "borrowerName": "Alice",
+    "amount": 30374,
+    "status": "Approved",
+    "closeDate": "2024-11-01"
+  },
+  {
+    "id": 421,
+    "borrowerName": "Helen",
+    "amount": 24133,
+    "status": "Rejected",
+    "closeDate": "2024-08-27"
+  },
+  {
+    "id": 422,
+    "borrowerName": "Helen",
+    "amount": 42066,
+    "status": "Approved",
+    "closeDate": "2024-11-26"
+  },
+  {
+    "id": 423,
+    "borrowerName": "David",
+    "amount": 16913,
+    "status": "Approved",
+    "closeDate": "2025-11-24"
+  },
+  {
+    "id": 424,
+    "borrowerName": "Jack",
+    "amount": 3412,
+    "status": "Closed",
+    "closeDate": "2024-07-14"
+  },
+  {
+    "id": 425,
+    "borrowerName": "Alice",
+    "amount": 49293,
+    "status": "Closed",
+    "closeDate": "2024-12-31"
+  },
+  {
+    "id": 426,
+    "borrowerName": "Grace",
+    "amount": 48441,
+    "status": "Pending",
+    "closeDate": "2024-05-31"
+  },
+  {
+    "id": 427,
+    "borrowerName": "Frank",
+    "amount": 12615,
+    "status": "Pending",
+    "closeDate": "2025-10-20"
+  },
+  {
+    "id": 428,
+    "borrowerName": "Ian",
+    "amount": 19737,
+    "status": "Rejected",
+    "closeDate": "2024-04-11"
+  },
+  {
+    "id": 429,
+    "borrowerName": "Frank",
+    "amount": 44895,
+    "status": "Rejected",
+    "closeDate": "2024-03-19"
+  },
+  {
+    "id": 430,
+    "borrowerName": "David",
+    "amount": 45294,
+    "status": "Closed",
+    "closeDate": "2025-11-20"
+  },
+  {
+    "id": 431,
+    "borrowerName": "Alice",
+    "amount": 48286,
+    "status": "Approved",
+    "closeDate": "2024-05-04"
+  },
+  {
+    "id": 432,
+    "borrowerName": "Eva",
+    "amount": 16699,
+    "status": "Pending",
+    "closeDate": "2024-07-20"
+  },
+  {
+    "id": 433,
+    "borrowerName": "Jack",
+    "amount": 20938,
+    "status": "Pending",
+    "closeDate": "2025-08-30"
+  },
+  {
+    "id": 434,
+    "borrowerName": "Grace",
+    "amount": 48782,
+    "status": "Rejected",
+    "closeDate": "2025-03-01"
+  },
+  {
+    "id": 435,
+    "borrowerName": "Grace",
+    "amount": 36634,
+    "status": "Pending",
+    "closeDate": "2024-09-25"
+  },
+  {
+    "id": 436,
+    "borrowerName": "David",
+    "amount": 35085,
+    "status": "Rejected",
+    "closeDate": "2025-02-06"
+  },
+  {
+    "id": 437,
+    "borrowerName": "Alice",
+    "amount": 3368,
+    "status": "Rejected",
+    "closeDate": "2024-10-22"
+  },
+  {
+    "id": 438,
+    "borrowerName": "Frank",
+    "amount": 23993,
+    "status": "Pending",
+    "closeDate": "2025-01-30"
+  },
+  {
+    "id": 439,
+    "borrowerName": "Alice",
+    "amount": 6573,
+    "status": "Closed",
+    "closeDate": "2024-07-13"
+  },
+  {
+    "id": 440,
+    "borrowerName": "Ian",
+    "amount": 31854,
+    "status": "Pending",
+    "closeDate": "2024-01-05"
+  },
+  {
+    "id": 441,
+    "borrowerName": "Charlie",
+    "amount": 2886,
+    "status": "Approved",
+    "closeDate": "2024-05-05"
+  },
+  {
+    "id": 442,
+    "borrowerName": "Ian",
+    "amount": 31106,
+    "status": "Approved",
+    "closeDate": "2024-10-04"
+  },
+  {
+    "id": 443,
+    "borrowerName": "Eva",
+    "amount": 35126,
+    "status": "Rejected",
+    "closeDate": "2025-03-20"
+  },
+  {
+    "id": 444,
+    "borrowerName": "Charlie",
+    "amount": 24262,
+    "status": "Closed",
+    "closeDate": "2025-09-02"
+  },
+  {
+    "id": 445,
+    "borrowerName": "Charlie",
+    "amount": 9923,
+    "status": "Approved",
+    "closeDate": "2025-05-16"
+  },
+  {
+    "id": 446,
+    "borrowerName": "Bob",
+    "amount": 25979,
+    "status": "Pending",
+    "closeDate": "2024-09-19"
+  },
+  {
+    "id": 447,
+    "borrowerName": "Frank",
+    "amount": 18778,
+    "status": "Approved",
+    "closeDate": "2025-11-27"
+  },
+  {
+    "id": 448,
+    "borrowerName": "Alice",
+    "amount": 12138,
+    "status": "Pending",
+    "closeDate": "2024-04-10"
+  },
+  {
+    "id": 449,
+    "borrowerName": "Ian",
+    "amount": 4213,
+    "status": "Approved",
+    "closeDate": "2024-02-02"
+  },
+  {
+    "id": 450,
+    "borrowerName": "Charlie",
+    "amount": 12756,
+    "status": "Approved",
+    "closeDate": "2025-02-27"
+  },
+  {
+    "id": 451,
+    "borrowerName": "David",
+    "amount": 31266,
+    "status": "Rejected",
+    "closeDate": "2024-10-27"
+  },
+  {
+    "id": 452,
+    "borrowerName": "Frank",
+    "amount": 24493,
+    "status": "Approved",
+    "closeDate": "2025-02-08"
+  },
+  {
+    "id": 453,
+    "borrowerName": "Eva",
+    "amount": 5696,
+    "status": "Pending",
+    "closeDate": "2025-05-24"
+  },
+  {
+    "id": 454,
+    "borrowerName": "Ian",
+    "amount": 34382,
+    "status": "Pending",
+    "closeDate": "2024-06-08"
+  },
+  {
+    "id": 455,
+    "borrowerName": "Charlie",
+    "amount": 31390,
+    "status": "Approved",
+    "closeDate": "2024-06-22"
+  },
+  {
+    "id": 456,
+    "borrowerName": "David",
+    "amount": 40937,
+    "status": "Rejected",
+    "closeDate": "2025-04-30"
+  },
+  {
+    "id": 457,
+    "borrowerName": "Alice",
+    "amount": 24479,
+    "status": "Closed",
+    "closeDate": "2025-05-27"
+  },
+  {
+    "id": 458,
+    "borrowerName": "David",
+    "amount": 3862,
+    "status": "Rejected",
+    "closeDate": "2025-10-21"
+  },
+  {
+    "id": 459,
+    "borrowerName": "Charlie",
+    "amount": 25660,
+    "status": "Pending",
+    "closeDate": "2025-02-19"
+  },
+  {
+    "id": 460,
+    "borrowerName": "Helen",
+    "amount": 30740,
+    "status": "Closed",
+    "closeDate": "2024-06-26"
+  },
+  {
+    "id": 461,
+    "borrowerName": "Jack",
+    "amount": 33079,
+    "status": "Rejected",
+    "closeDate": "2025-05-03"
+  },
+  {
+    "id": 462,
+    "borrowerName": "Grace",
+    "amount": 5747,
+    "status": "Closed",
+    "closeDate": "2024-09-17"
+  },
+  {
+    "id": 463,
+    "borrowerName": "David",
+    "amount": 11896,
+    "status": "Closed",
+    "closeDate": "2025-04-29"
+  },
+  {
+    "id": 464,
+    "borrowerName": "Helen",
+    "amount": 43678,
+    "status": "Approved",
+    "closeDate": "2024-10-20"
+  },
+  {
+    "id": 465,
+    "borrowerName": "Grace",
+    "amount": 33955,
+    "status": "Closed",
+    "closeDate": "2024-01-03"
+  },
+  {
+    "id": 466,
+    "borrowerName": "Helen",
+    "amount": 22681,
+    "status": "Closed",
+    "closeDate": "2024-02-20"
+  },
+  {
+    "id": 467,
+    "borrowerName": "Helen",
+    "amount": 20273,
+    "status": "Rejected",
+    "closeDate": "2024-06-12"
+  },
+  {
+    "id": 468,
+    "borrowerName": "Helen",
+    "amount": 7867,
+    "status": "Closed",
+    "closeDate": "2025-09-26"
+  },
+  {
+    "id": 469,
+    "borrowerName": "Ian",
+    "amount": 24169,
+    "status": "Approved",
+    "closeDate": "2025-09-07"
+  },
+  {
+    "id": 470,
+    "borrowerName": "Helen",
+    "amount": 37830,
+    "status": "Closed",
+    "closeDate": "2025-10-07"
+  },
+  {
+    "id": 471,
+    "borrowerName": "Alice",
+    "amount": 48102,
+    "status": "Closed",
+    "closeDate": "2024-08-08"
+  },
+  {
+    "id": 472,
+    "borrowerName": "Charlie",
+    "amount": 38919,
+    "status": "Approved",
+    "closeDate": "2024-09-23"
+  },
+  {
+    "id": 473,
+    "borrowerName": "Bob",
+    "amount": 26358,
+    "status": "Closed",
+    "closeDate": "2024-12-02"
+  },
+  {
+    "id": 474,
+    "borrowerName": "Eva",
+    "amount": 38563,
+    "status": "Approved",
+    "closeDate": "2024-04-23"
+  },
+  {
+    "id": 475,
+    "borrowerName": "Helen",
+    "amount": 34258,
+    "status": "Closed",
+    "closeDate": "2024-01-28"
+  },
+  {
+    "id": 476,
+    "borrowerName": "Bob",
+    "amount": 15133,
+    "status": "Approved",
+    "closeDate": "2024-06-07"
+  },
+  {
+    "id": 477,
+    "borrowerName": "Jack",
+    "amount": 11690,
+    "status": "Closed",
+    "closeDate": "2025-01-15"
+  },
+  {
+    "id": 478,
+    "borrowerName": "Eva",
+    "amount": 16386,
+    "status": "Approved",
+    "closeDate": "2025-08-16"
+  },
+  {
+    "id": 479,
+    "borrowerName": "Eva",
+    "amount": 9062,
+    "status": "Pending",
+    "closeDate": "2025-03-30"
+  },
+  {
+    "id": 480,
+    "borrowerName": "Grace",
+    "amount": 37827,
+    "status": "Approved",
+    "closeDate": "2024-02-21"
+  },
+  {
+    "id": 481,
+    "borrowerName": "Jack",
+    "amount": 13435,
+    "status": "Pending",
+    "closeDate": "2024-07-09"
+  },
+  {
+    "id": 482,
+    "borrowerName": "Jack",
+    "amount": 25944,
+    "status": "Rejected",
+    "closeDate": "2025-07-10"
+  },
+  {
+    "id": 483,
+    "borrowerName": "Helen",
+    "amount": 40920,
+    "status": "Closed",
+    "closeDate": "2025-03-11"
+  },
+  {
+    "id": 484,
+    "borrowerName": "Alice",
+    "amount": 39485,
+    "status": "Closed",
+    "closeDate": "2025-01-08"
+  },
+  {
+    "id": 485,
+    "borrowerName": "Bob",
+    "amount": 5963,
+    "status": "Rejected",
+    "closeDate": "2024-08-14"
+  },
+  {
+    "id": 486,
+    "borrowerName": "Frank",
+    "amount": 37290,
+    "status": "Approved",
+    "closeDate": "2024-04-24"
+  },
+  {
+    "id": 487,
+    "borrowerName": "Frank",
+    "amount": 5783,
+    "status": "Approved",
+    "closeDate": "2024-10-20"
+  },
+  {
+    "id": 488,
+    "borrowerName": "Jack",
+    "amount": 6708,
+    "status": "Rejected",
+    "closeDate": "2025-11-03"
+  },
+  {
+    "id": 489,
+    "borrowerName": "Bob",
+    "amount": 18133,
+    "status": "Pending",
+    "closeDate": "2024-03-27"
+  },
+  {
+    "id": 490,
+    "borrowerName": "Ian",
+    "amount": 14064,
+    "status": "Approved",
+    "closeDate": "2024-07-01"
+  },
+  {
+    "id": 491,
+    "borrowerName": "Frank",
+    "amount": 42096,
+    "status": "Rejected",
+    "closeDate": "2025-11-14"
+  },
+  {
+    "id": 492,
+    "borrowerName": "Alice",
+    "amount": 16655,
+    "status": "Rejected",
+    "closeDate": "2025-09-17"
+  },
+  {
+    "id": 493,
+    "borrowerName": "Frank",
+    "amount": 4961,
+    "status": "Pending",
+    "closeDate": "2024-03-29"
+  },
+  {
+    "id": 494,
+    "borrowerName": "Ian",
+    "amount": 39157,
+    "status": "Approved",
+    "closeDate": "2025-06-17"
+  },
+  {
+    "id": 495,
+    "borrowerName": "David",
+    "amount": 2877,
+    "status": "Closed",
+    "closeDate": "2025-09-09"
+  },
+  {
+    "id": 496,
+    "borrowerName": "David",
+    "amount": 12025,
+    "status": "Pending",
+    "closeDate": "2024-11-26"
+  },
+  {
+    "id": 497,
+    "borrowerName": "Charlie",
+    "amount": 47938,
+    "status": "Rejected",
+    "closeDate": "2025-03-15"
+  },
+  {
+    "id": 498,
+    "borrowerName": "Grace",
+    "amount": 24426,
+    "status": "Pending",
+    "closeDate": "2025-09-20"
+  },
+  {
+    "id": 499,
+    "borrowerName": "David",
+    "amount": 2510,
+    "status": "Rejected",
+    "closeDate": "2024-04-12"
+  },
+  {
+    "id": 500,
+    "borrowerName": "Alice",
+    "amount": 29114,
+    "status": "Closed",
+    "closeDate": "2024-10-21"
+  }
+]
