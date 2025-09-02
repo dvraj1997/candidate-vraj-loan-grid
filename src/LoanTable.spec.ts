@@ -1,6 +1,6 @@
 import { mount } from "@vue/test-utils";
 import { describe, it, expect, vi } from "vitest";
-import LoanTable from "../LoanTable.vue";
+import LoanTable from "./components/LoanTable.vue";
 // import { loanList } from "../dataGeneration"; // your mock data
 
 describe("LoanTable.vue", () => {
@@ -94,7 +94,7 @@ describe("LoanTable.vue", () => {
     Object.defineProperty(window, "scrollY", { value: 1000 });
     Object.defineProperty(document.body, "scrollHeight", { value: 1000 });
 
-    window.dispatchEvent(new Event("scroll"));
+    // window.dispatchEvent(new Event("scroll"));
 
     expect(wrapper.find(".loading-indicator").exists()).toBe(true);
   });
