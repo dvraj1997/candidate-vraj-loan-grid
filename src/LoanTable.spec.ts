@@ -1,7 +1,7 @@
 import { mount } from "@vue/test-utils";
 import { describe, it, expect, vi } from "vitest";
 import LoanTable from "../LoanTable.vue";
-import { loanList } from "../dataGeneration"; // your mock data
+// import { loanList } from "../dataGeneration"; // your mock data
 
 describe("LoanTable.vue", () => {
   it("renders table headers correctly", () => {
